@@ -16,7 +16,7 @@ class DocumentImport implements ToCollection, WithHeadingRow
     /**
     * @param Collection $collection
     */
-    public function collection(Collection $rows)
+    public function collection(Collection $rows): void
     {
         $no = Document::count();
         $documents = collect();

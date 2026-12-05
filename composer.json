@@ -10,13 +10,13 @@
     "require": {
         "php": "^8.3",
         "barryvdh/laravel-dompdf": "^3.1.2",
+        "dyrynda/laravel-cascade-soft-deletes": "dev-l13-compatibility",
         "guzzlehttp/guzzle": "^7.10.0",
-        "inertiajs/inertia-laravel": "^2.0.22",
+        "inertiajs/inertia-laravel": "^3.0",
         "laravel/framework": "^13.1.1",
         "laravel/tinker": "^3",
-        "maatwebsite/excel": "^3.1.68",
+        "maatwebsite/excel": "^4.0",
         "rap2hpoutre/fast-excel": "dev-l13-compatibility",
-        "dyrynda/laravel-cascade-soft-deletes": "dev-l13-compatibility",
         "tightenco/ziggy": "^2.6.2"
     },
     "require-dev": {
@@ -25,7 +25,7 @@
         "laravel/sail": "^1.54.0",
         "mockery/mockery": "^1.6.12",
         "nunomaduro/collision": "^8.9.1",
-        "phpunit/phpunit": "^12.5.14",
+        "phpunit/phpunit": "^13.0",
         "spatie/laravel-ignition": "^2.12.0"
     },
     "autoload": {
